@@ -1,0 +1,8 @@
+# Datos generados por el notebook
+data/processed/*.csv
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+~$*
